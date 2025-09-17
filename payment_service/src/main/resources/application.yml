@@ -18,6 +18,10 @@ spring:
 
 kafka:
   topics:
+    partitions:
+      count: 3
+    replication:
+      factor: 1
     new-orders: new_orders
     payed-orders: payed_orders
 
